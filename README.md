@@ -2,7 +2,7 @@
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0E7490?style=for-the-badge)](https://portfolio-jitender.web.app/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-1E3A5F?style=for-the-badge)](https://www.linkedin.com/in/jitender607/)
 
-**Machine Learning** · **Web Development** · **Connected Systems**
+**Artificial Intelligence** · **Web Development** · **Connected Systems**
 
 ## About
 
