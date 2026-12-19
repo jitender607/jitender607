@@ -214,16 +214,7 @@ alias contact='cat ~/contact.info'
 $ cat ~/contact.info
 ```
 ```
-┌─────────────────────────────┐
-│ 📧 your.email@example.com   │
-│ 🐙 github.com/yourusername  │
-│ 💼 linkedin.com/in/you      │
-│ 📸 instagram.com/you        │
-│ 🌐 your-portfolio.com       │
-│                             │
-│ Response: < 24h             │
-│ Status: ● Online            │
-└─────────────────────────────┘
+Contact and portfolio links are in the profile sidebar.
 ```
 
 <details>
